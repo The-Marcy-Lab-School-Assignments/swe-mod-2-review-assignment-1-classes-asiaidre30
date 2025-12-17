@@ -15,12 +15,12 @@ For example, a `Song` and a `MediaItem` have an inheritance relationship because
 
 ### Response 1
 
-1. Your response...
-2. Your response...
-3. Your response...
-4. Your response...
-5. Your response...
-6. Your response...
+1. `Composition`- A car has engine, but an engine is not a type of car.
+2. `Inheritance` - A dog is a type of animal.
+3. `Composition` - A classroom contains multiple students.
+4. `Inheritance` - A rectangle is a type of shape.
+5. `Composition` - A computer contains a CPU.
+6. `Inheritance` - A manager is a type of employee.
 
 ---
 
@@ -32,7 +32,15 @@ In your own words, explain what polymorphism means and why it is useful. Use the
 
 ### Response 2
 
-Your response...
+`polymorphism` means that different classes can use the **_same method name_** but behaves in different ways.
+
+In this `assignment` `Song`, `Podcast`, and `AudioBook` all extend the `MediaItem` base class. Even though they all share the method name (`play()`), each one does something:
+
+- A **Song** plays music
+- A **Podcast** plays an episode.
+- An **Audiobook** plays a book narration
+
+This is useful because we can treat all of them as `MediaItems` objects and still get the correct behavior when `play()` is calling. It makes the code easier to reuse, organize and extends without changing the existing logic.
 
 ---
 
@@ -46,6 +54,10 @@ b) Give an example of when you would want to use a static property or method ins
 
 ### Response 3
 
-a) Your response...
+a) An **instance property** belongs to a specific object created from a class. Each instance can have its own value, and you access it using the value itself.
 
-b) Your response...
+A **static property** belongs to the class itself, and not to any individual instance.It is shared across all instances and is accessed using the class name.
+
+b) You would use a **static property** or **method** when the data or behavior applies to the class as a whole. not to one specific object.
+
+For example, a `mediaItem` class might use a static properrty to keep track of the total number of media items created, or a static method to display general information about media items. This makes sense because that information does not belong to any single instance.
